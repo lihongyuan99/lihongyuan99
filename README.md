@@ -1,6 +1,10 @@
 ## Open-source contributions
 
-**67 merged PRs · 9 projects**
+**68 merged PRs · 10 projects**
+
+### [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) · 1 merged
+
+- fix&#40;examples&#41;: restore buildable go.sum for claude-web-search-router plugin — [#5944](https://github.com/router-for-me/CLIProxyAPI/pull/5944) · 2026-12-08
 
 ### [bytedance/deer-flow](https://github.com/bytedance/deer-flow) · 23 merged &nbsp; <a href="https://trendshift.io/repositories/14699"><img src="https://trendshift.io/api/badge/repositories/14699" alt="bytedance/deer-flow | Trendshift" width="136" height="30" align="center" /></a>
 
